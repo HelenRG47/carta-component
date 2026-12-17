@@ -1,3 +1,15 @@
+# Carta - Componente personalizado JavaFX
+
+## Descripción
+
+Carta es un componente visual de JavaFX 25
+basado en la práctica 3.1.
+
+Permite personalizar el texto, el color y la imagen de una carta, seleccionarla, girarla y deshabilitarla.
+
+Se puede utilizar en otros proyectos mediante un archivo JAR
+e importar en Scene Builder.
+
 ## Estados visuales de la carta
 
 ### Reverso
@@ -89,8 +101,6 @@ Scene Builder o mediante los métodos getters y setters de Java.
 
 - **Un clic:** selecciona o deselecciona la carta.
 - **Doble clic:** gira la carta.
-- **Arrastrar:** permite desplazar temporalmente la carta.
-- **Soltar:** devuelve la carta a su posición inicial.
 
 ### Ejemplo de uso en Java
 
@@ -171,9 +181,6 @@ funcionalidades, puedes seguir estos pasos:
 
 - Añadir nuevos diseños para el reverso de las cartas.
 - Incorporar animaciones al girar la carta.
-- Permitir diferentes estilos de baraja.
-- Añadir efectos de sonido.
-- Personalizar el color del borde de selección.
 
 Se recomienda mantener las propiedades observables y los
 eventos existentes para garantizar la compatibilidad con
