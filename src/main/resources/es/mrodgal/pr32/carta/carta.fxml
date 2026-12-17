@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="carta" onMouseClicked="#pulsar" onMouseDragged="#arrastrar" onMousePressed="#iniciar" onMouseReleased="#soltar" prefHeight="100" prefWidth="74" style="-fx-background-color: white; -fx-background-radius: 8;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="es.mrodgal.pr32.carta.CartaController">
+    <Label fx:id="valor" alignment="CENTER" prefHeight="100" prefWidth="74" style="-fx-font-size: 21px; -fx-font-weight: bold;" text="A ♥" textFill="FIREBRICK" />
+    <ImageView fx:id="imagen" fitHeight="40" fitWidth="40" layoutX="17" layoutY="46" preserveRatio="true" />
+    <Label fx:id="reverso" alignment="CENTER" prefHeight="100" prefWidth="74" style="-fx-background-color: #24496b; -fx-background-radius: 8; -fx-font-size: 26px;" text="◆" textFill="WHITE" />
+    <Label fx:id="marco" mouseTransparent="true" prefHeight="100" prefWidth="74" style="-fx-border-color: #cad5df; -fx-border-radius: 8; -fx-border-width: 2;" textFill="GOLD" />
+</AnchorPane>
